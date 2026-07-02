@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4">📊 Smart Home Report</h2>
+
+<div class="row">
+
+<div class="col-md-4 mb-3">
+<div class="card text-white bg-primary shadow">
+<div class="card-body">
+<h4>Total Devices</h4>
+<h2>{{total}}</h2>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-3">
+<div class="card text-white bg-success shadow">
+<div class="card-body">
+<h4>Active Devices</h4>
+<h2>{{active}}</h2>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-3">
+<div class="card text-white bg-danger shadow">
+<div class="card-body">
+<h4>Inactive Devices</h4>
+<h2>{{inactive}}</h2>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-3">
+<div class="card text-white bg-warning shadow">
+<div class="card-body">
+<h4>Faulty Devices</h4>
+<h2>{{faulty}}</h2>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-3">
+<div class="card text-white bg-info shadow">
+<div class="card-body">
+<h4>Pending Queue</h4>
+<h2>{{pending}}</h2>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-3">
+<div class="card text-white bg-dark shadow">
+<div class="card-body">
+<h4>Activity Logs</h4>
+<h2>{{activities}}</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+{% endblock %}

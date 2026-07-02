@@ -1,0 +1,74 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1 class="mb-4 fw-bold">
+    📊 Dashboard
+</h1>
+
+<div class="row g-4">
+
+    <!-- Total Devices -->
+    <div class="col-md-3">
+        <div class="card text-white bg-primary shadow-lg border-0 rounded-4">
+            <div class="card-body text-center">
+                <h1>🏠</h1>
+                <h5>Total Devices</h5>
+                <h2>{{ total }}</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Active -->
+    <div class="col-md-3">
+        <div class="card text-white bg-success shadow-lg border-0 rounded-4">
+            <div class="card-body text-center">
+                <h1>🟢</h1>
+                <h5>Active</h5>
+                <h2>{{ active }}</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Inactive -->
+    <div class="col-md-3">
+        <div class="card text-white bg-danger shadow-lg border-0 rounded-4">
+            <div class="card-body text-center">
+                <h1>🔴</h1>
+                <h5>Inactive</h5>
+                <h2>{{ inactive }}</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Faulty -->
+    <div class="col-md-3">
+        <div class="card text-white bg-warning shadow-lg border-0 rounded-4">
+            <div class="card-body text-center">
+                <h1>⚠️</h1>
+                <h5>Faulty</h5>
+                <h2>{{ faulty }}</h2>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<hr class="my-5">
+
+<div class="card shadow-lg border-0 rounded-4">
+    <div class="card-body">
+
+        <h3>🏡 Smart Home Overview</h3>
+
+        <p class="text-muted">
+            Welcome to the Smart Home Device Controller.
+            Monitor connected devices, control appliances,
+            manage automation modes, view reports, and maintain
+            activity logs from one centralized dashboard.
+        </p>
+
+    </div>
+</div>
+
+{% endblock %}

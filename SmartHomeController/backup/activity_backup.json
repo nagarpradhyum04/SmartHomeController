@@ -1,0 +1,147 @@
+[
+    {
+        "time": "02-07-2026 01:22:03 AM",
+        "device": "living 1",
+        "status": "OFF"
+    },
+    {
+        "time": "02-07-2026 01:22:05 AM",
+        "device": "light ",
+        "status": "ON"
+    },
+    {
+        "time": "02-07-2026 11:07:33 AM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    },
+    {
+        "time": "02-07-2026 11:07:35 AM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    },
+    {
+        "time": "02-07-2026 11:07:40 AM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    },
+    {
+        "time": "02-07-2026 11:10:11 AM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    },
+    {
+        "time": "02-07-2026 11:10:20 AM",
+        "device": "living 1",
+        "status": "ON"
+    },
+    {
+        "time": "02-07-2026 11:10:23 AM",
+        "device": "light ",
+        "status": "ON"
+    },
+    {
+        "time": "02-07-2026 11:10:24 AM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    },
+    {
+        "time": "02-07-2026 11:15:03 AM",
+        "device": "living 1",
+        "status": "ON"
+    },
+    {
+        "time": "02-07-2026 11:23:45 AM",
+        "device": "Automation",
+        "status": "Morning Mode Activated"
+    },
+    {
+        "time": "02-07-2026 11:23:46 AM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    },
+    {
+        "time": "02-07-2026 11:23:48 AM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    },
+    {
+        "time": "02-07-2026 11:23:50 AM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    },
+    {
+        "time": "02-07-2026 11:23:59 AM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    },
+    {
+        "time": "02-07-2026 11:24:03 AM",
+        "device": "Automation",
+        "status": "Morning Mode Activated"
+    },
+    {
+        "time": "02-07-2026 11:34:25 AM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    },
+    {
+        "time": "02-07-2026 11:37:50 AM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    },
+    {
+        "time": "02-07-2026 12:43:04 PM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    },
+    {
+        "time": "02-07-2026 12:43:11 PM",
+        "device": "Automation",
+        "status": "Morning Mode Activated"
+    },
+    {
+        "time": "02-07-2026 12:43:55 PM",
+        "device": "living 1",
+        "status": "OFF"
+    },
+    {
+        "time": "02-07-2026 12:43:59 PM",
+        "device": "light ",
+        "status": "OFF"
+    },
+    {
+        "time": "02-07-2026 12:44:01 PM",
+        "device": "AC ",
+        "status": "ON"
+    },
+    {
+        "time": "02-07-2026 12:44:04 PM",
+        "device": "living 1",
+        "status": "ON"
+    },
+    {
+        "time": "02-07-2026 12:44:06 PM",
+        "device": "light ",
+        "status": "ON"
+    },
+    {
+        "time": "02-07-2026 02:53:21 PM",
+        "device": "living 1",
+        "status": "ON"
+    },
+    {
+        "time": "02-07-2026 02:53:25 PM",
+        "device": "light ",
+        "status": "OFF"
+    },
+    {
+        "time": "02-07-2026 02:53:31 PM",
+        "device": "AC ",
+        "status": "OFF"
+    },
+    {
+        "time": "02-07-2026 02:53:39 PM",
+        "device": "Automation",
+        "status": "Night Mode Activated"
+    }
+]

@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4">📝 Activity Logs</h2>
+
+<table class="table table-bordered table-striped">
+
+<thead class="table-dark">
+
+<tr>
+
+<th>Time</th>
+
+<th>Device</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+{% for log in logs %}
+
+<tr>
+
+<td>{{log.time}}</td>
+
+<td>{{log.device}}</td>
+
+<td>
+
+{% if log.status=="ON" %}
+
+<span class="badge bg-success">ON</span>
+
+{% else %}
+
+<span class="badge bg-danger">{{log.status}}</span>
+
+{% endif %}
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+{% endblock %}

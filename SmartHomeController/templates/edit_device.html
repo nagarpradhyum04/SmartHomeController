@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Edit Device</h2>
+
+<form method="POST">
+
+<div class="mb-3">
+
+<label>ID</label>
+
+<input
+class="form-control"
+name="id"
+value="{{device.id}}">
+
+</div>
+
+<div class="mb-3">
+
+<label>Name</label>
+
+<input
+class="form-control"
+name="name"
+value="{{device.name}}">
+
+</div>
+
+<div class="mb-3">
+
+<label>Type</label>
+
+<input
+class="form-control"
+name="type"
+value="{{device.type}}">
+
+</div>
+
+<div class="mb-3">
+
+<label>Status</label>
+
+<select class="form-control" name="status">
+
+<option {% if device.status=="ON" %}selected{% endif %}>ON</option>
+
+<option {% if device.status=="OFF" %}selected{% endif %}>OFF</option>
+
+<option {% if device.status=="FAULTY" %}selected{% endif %}>FAULTY</option>
+
+</select>
+
+</div>
+
+<div class="mb-3">
+
+<label>Location</label>
+
+<input
+class="form-control"
+name="location"
+value="{{device.location}}">
+
+</div>
+
+<button class="btn btn-success">
+Update Device
+</button>
+
+<a href="/devices" class="btn btn-secondary">
+Cancel
+</a>
+
+</form>
+
+{% endblock %}

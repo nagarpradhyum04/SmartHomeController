@@ -1,0 +1,121 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+
+    <div>
+        <h2 class="fw-bold">📋 Device List</h2>
+        <p class="text-muted mb-0">
+            Manage all smart home devices
+        </p>
+    </div>
+
+    <div class="card shadow border-0 px-4 py-2">
+        <h6 class="mb-1">Total Devices</h6>
+        <h3 class="text-primary mb-0">{{ devices|length }}</h3>
+    </div>
+
+</div>
+
+<div class="card shadow-lg border-0 rounded-4">
+
+<div class="card-body">
+
+<div class="table-responsive">
+
+<table class="table table-hover align-middle">
+
+<thead class="table-primary">
+
+<tr>
+
+<th>#</th>
+<th>ID</th>
+<th>Name</th>
+<th>Type</th>
+<th>Status</th>
+<th>Location</th>
+<th class="text-center">Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+{% for device in devices %}
+
+<tr>
+
+<td>{{ loop.index }}</td>
+
+<td>
+<strong>{{ device.id }}</strong>
+</td>
+
+<td>{{ device.name }}</td>
+
+<td>
+<span class="badge bg-info text-dark">
+{{ device.type|capitalize }}
+</span>
+</td>
+
+<td>
+
+{% if device.status=="ON" %}
+
+<span class="badge bg-success px-3 py-2">
+🟢 ON
+</span>
+
+{% elif device.status=="OFF" %}
+
+<span class="badge bg-danger px-3 py-2">
+🔴 OFF
+</span>
+
+{% else %}
+
+<span class="badge bg-warning text-dark px-3 py-2">
+⚠️ FAULTY
+</span>
+
+{% endif %}
+
+</td>
+
+<td>{{ device.location|capitalize }}</td>
+
+<td class="text-center">
+
+<a href="/edit/{{device.id}}" class="btn btn-warning btn-sm me-2">
+<i class="fa-solid fa-pen"></i> Edit
+</a>
+
+<a href="/delete/{{device.id}}"
+class="btn btn-danger btn-sm"
+onclick="return confirm('Delete this device?')">
+
+<i class="fa-solid fa-trash"></i> Delete
+
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,23 @@
+[
+    {
+        "id": "101",
+        "name": "living 1",
+        "type": "light",
+        "status": "OFF",
+        "location": "hall"
+    },
+    {
+        "id": "102",
+        "name": "light ",
+        "type": "fan",
+        "status": "ON",
+        "location": "hall"
+    },
+    {
+        "id": "103",
+        "name": "AC ",
+        "type": "AC",
+        "status": "ON",
+        "location": "hall"
+    }
+]
